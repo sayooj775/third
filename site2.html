@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <nav class="max-w-7xl px-8 py-4 p-5 gap-5 flex flex-wrap lg:flex-nowrap justify-between items-center mx-auto lg:ml-52">
+        <div class="text-2xl item-center font-bold">
+           <h1 class="whitespace-nowrap"><i class="fa-solid fa-mug-hot text-amber-700 "></i>The Coffee House</h1> 
+        </div>
+        <input type="checkbox" id="menu" class="peer sr-only">
+        <label for="menu" class="lg:hidden text-3xl cursor-pointer">
+            ☰
+        </label>
+        <div class="hidden peer-checked:flex lg:flex flex-col lg:flex-row font-bold w-full lg:w-auto mx-auto gap-5">
+            <a href="#" class="bg-amber-700 text-white px-5 py-1 w-fit rounded-lg hover:bg-amber-900">home</a>
+            <a href="#" class="hover:text-blue-700 py-1">about</a>
+            <a href="#" class="hover:text-blue-700 py-1">menu</a>
+            <a href="#" class="hover:text-blue-700 py-1">gallery</a>
+            <a href="#" class="hover:text-blue-700 py-1">contact</a>
+        </div>
+        <div class="bg-amber-700 hover:bg-amber-900 text-white py-1 px-7 rounded-lg whitespace-nowrap lg:mr-44">
+            <button>order now</button>
+        </div>
+    </nav>
+    <section class="bg-[url(coffee.jpg)] h-96 bg-cover bg-center flex items-center">
+        <div class="bg-black/50 text-white w-fit rounded-lg p-8 ml-8 md:ml-24 max-w=md lg:ml-52">
+            <h1 class="font-bold text-3xl ">
+                Enjoy Fresh Coffee <br>
+                at The Coffee House   
+            </h1>
+            <p class="pt-5 text-gray-200">great coffee,delicious food and a relaxing <br>
+            atmosphere to refresh your day</p>
+            <button class=" mt-5 bg-amber-800 text-white rounded-lg py-2 px-5 w-fit hover:bg-amber-900">explore more</button>
+        </div>
+
+    </section>
+    <section class="flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-20 py-8 px-6">
+       <div class="flex gap-5">
+            <i class="fa-solid fa-mug-hot text-amber-700 bg-amber-200 h-11 w-11 text-3xl rounded-3xl flex items-center justify-center"></i>
+            <div class="">
+                <h1 class="font-bold">best coffee</h1>
+            <p>freshly brewed,rich and aromatic</p>
+            </div>
+        </div>
+        <div class="flex gap-5">
+            <i class="fa-solid fa-utensils text-amber-700 bg-amber-200 h-11 w-11 text-3xl rounded-3xl flex items-center justify-center"></i>
+            <div class="">
+                <h1 class="font-bold">best coffee</h1>
+            <p>freshly brewed,rich and aromatic</p>
+            </div>
+        </div>
+        <div class="flex gap-5">
+            <i class="fa-solid fa-leaf text-amber-700 bg-amber-200 h-11 w-11 text-3xl rounded-3xl flex items-center justify-center"></i>
+            <div class="">
+                <h1 class="font-bold">best coffee</h1>
+            <p>freshly brewed,rich and aromatic</p>
+            </div>
+        </div>
+    </section>
+    <section class="bg-amber-100 text-black px-6">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-10">
+             <div class=" w-full md:w-1/2 shrink-0 py-12">
+               <img src="coffee.jpg" 
+               class="w-full object-cover h-[200px] w[500px] rounded-xl shadow-md"
+                alt="cafe interior">
+             </div>
+             <div class="flex-row">
+                <h1 class="text-amber-700 font-bold">
+                    about us
+                </h1>
+                <h1 class="font-bold text-2xl">A Place for Coffee Lovers</h1>
+                <p>
+                    we are passionate about serving high-quality coffee <br>
+                    and delicious food in a warm and comfortable space
+                </p>
+                <button class="bg-amber-800 text-white px-7 py-2 rounded-lg mt-2">learn more</button>
+             </div>
+        </div>
+    </section>
+    <section class="py-6 px-8">
+        <div class="text-center">
+            <h2 class="text-3xl font-bold text-nuetral-900"> 
+                Our Popular Menu 
+            </h2>
+            <div class="mx-auto mt-3.5 h-1.5 w-16 rounded-sm bg-[#6f4228]"></div>
+        </div>
+    </section>
+</body>
+</html>
